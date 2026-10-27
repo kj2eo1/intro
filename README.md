@@ -40,7 +40,7 @@ PizzaBurger, AzureTime (post), 1x1x1x1 x everyone, DoubleFadora past
 
 any selfcest / mirrorship, poprocks (Barb x Poppy), pinksun (sun x blixer), any ship in among us, Dark enchantress Cookie x Captain Ice Cookie
 
-  + do NOT interest
+  + do NOT interact
 
 incest, large age-gap, romancing toxic dynamics, problematic headcanon, drawing nsfw arts as minor (sorry)
   
