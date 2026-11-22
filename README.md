@@ -2,15 +2,15 @@
 
   + I like
 
-editing, drawing & animation, talking / Listen, Being in space, living in peace with my wife (I wish)
+editing, drawing & animation, talking / Listen, Being in space
 
   + favorite thing🤔
 
-Pink & red, bánh tart trứng, don’t have a fav songs
+red, tart, don't have favorite song yet
 
   + I dislike
 
-Care about being famous / my fan:(, being touched by anyone else, judge / mock victim
+being touched by anyone else, judge / mock victim
 
   + Favorite Character
 
@@ -18,7 +18,7 @@ pomegranate cookie, outis & Hermann, Blixer jsab, Annihilated & Friends Forsaken
 
   + Last Favorite Character
 
-Valentino, Douma, 007n7 & 1x1x1x1, ShadowMilkCookie
+Valentino, Douma, 007n7 & 1x1x1x1
 
   + interest
 
@@ -34,7 +34,7 @@ DuseTaph (my wife's favorite ship) any canon ship, multipleshipper (I hate writi
 
   + loss of ship interest
 
-PizzaBurger, AzureTime (post), 1x1x1x1 x everyone, DoubleFadora past
+PizzaBurger (Shipper / fan), AzureTime (post)
 
  + Another Favourite Ship
 
