@@ -14,11 +14,7 @@ being touched by anyone else, judge / mock victim
 
   + Favorite Character
 
-pomegranate cookie, outis & Hermann, Blixer jsab, Annihilated & Friends Forsaken collab jsab, boggles, Sevika,  Drolta Tzuentes, 
-
-  + Last Favorite Character
-
-Valentino, Douma, 007n7 & 1x1x1x1
+pomegranate cookie, outis & Hermann, Blixer jsab, Annihilated & Friends Forsaken collab jsab, boggles, Sevika,  Drolta Tzuentes
 
   + interest
 
@@ -31,10 +27,6 @@ HarpoonQueen, PayCheck
   + ship interest by
 
 DuseTaph (my wife's favorite ship) any canon ship, multipleshipper (I hate writing again) 
-
-  + loss of ship interest
-
-PizzaBurger (Shipper / fan), AzureTime (post)
 
  + Another Favourite Ship
 
